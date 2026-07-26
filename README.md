@@ -2,24 +2,6 @@
 
 **KrishiLens** is a specialized Android application designed for smart agriculture analysis. This client seamlessly integrates with the KrishiLens platform, providing a native mobile interface for crop monitoring and image-based analysis.
 
-## 🔒 Proprietary & Confidential
-
-**This project is NOT Open Source.**
-
-**Copyright © 2025 Harsh Deep Singh. All Rights Reserved.**
-
-Unauthorized copying, modification, distribution, or use of this software, via any medium, is strictly prohibited. This software is proprietary and confidential.
-
-### 💼 Commercial Usage & Licensing
-If you wish to use this software, source code, or any associated assets for your own project, business, or research, you must obtain a **commercial license**.
-
-**To purchase a license or request usage rights, please contact:**
-📧 **Email:** harshdeepsingh.in@outlook.com
-
-*Any usage without a valid license agreement is a violation of copyright laws and will be subject to legal action.*
-
----
-
 ## 📱 Key Features
 
 * **Hybrid WebView Architecture:** Optimized web integration for the KrishiLens platform.
